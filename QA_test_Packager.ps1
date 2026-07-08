@@ -1041,7 +1041,7 @@ function New-MainForm {
             Invoke-UpgradeWizard
         }
 
-    $btnCopyQA = New-ActionButton '📋  COPY TO QA FOLDER' $Script:CLR.BTN_COPY `
+    $btnCopyQA = New-ActionButton '📋  COPY FILES TO FOLDER' $Script:CLR.BTN_COPY `
         (New-Object System.Drawing.Point(628,44)) `
         (New-Object System.Drawing.Size(204,56)) {
             Show-CopyDialog -AppFolder $Script:State.AppFolder
