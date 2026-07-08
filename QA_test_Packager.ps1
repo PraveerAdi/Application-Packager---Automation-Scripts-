@@ -6,8 +6,8 @@
     Provides a step-by-step wizard to Install, Uninstall, Upgrade, and Copy packages using
     PsExec (SYSTEM context), with integrated log parsing.
 .NOTES
-    Author        : Vigneswari R
-    Version       : 2.1.0
+    Author        : Praveer Aditya Eswaran
+    Version       : 1.0
     Environment   : Windows 10/11, PowerShell 5.1+
 #>
 
@@ -19,7 +19,7 @@ $ErrorActionPreference = 'Stop'
 # ─────────────────────────────────────────────────────────────────────────────
 $Script:PSEXEC_PATH    = 'C:\temp\psexec.exe'
 $Script:LOG_ROOT       = "$env:WINDIR\Logs\Software"
-$Script:TOOL_VERSION   = '2.1.0'
+$Script:TOOL_VERSION   = '1.0'
 $Script:TOOL_TITLE     = "PSADT Package Testing & Deployment Wizard"
 
 # ─────────────────────────────────────────────────────────────────────────────
